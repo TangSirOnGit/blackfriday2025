@@ -25,7 +25,11 @@ Perfect for creators, developers, and anyone looking to save big this season —
 ### 📈 SaaS & Marketing
 | Product | Description | Discount | Link |
 |----------|--------------|-----------|------|
-| | | | |
+### 📈 SaaS & Marketing
+| Product | Description | Discount | Link |
+|----------|--------------|-----------|------|
+| [Firsto](https://firsto.co) | Launch your SaaS or AI tool, get indexed on Google fast and reach real users. | 20% OFF on all Launch Plans with code `BLACKFRIDAY` | [Claim Deal](https://firsto.co)
+
 
 ### 🎓 Courses & Learning
 | Product | Description | Discount | Link |
