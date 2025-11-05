@@ -22,9 +22,7 @@ Perfect for creators, developers, and anyone looking to save big this season —
 |----------|--------------|-----------|------|
 | | | | |
 
-### 📈 SaaS & Marketing
-| Product | Description | Discount | Link |
-|----------|--------------|-----------|------|
+
 ### 📈 SaaS & Marketing
 | Product | Description | Discount | Link |
 |----------|--------------|-----------|------|
