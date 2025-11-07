@@ -27,6 +27,7 @@ Perfect for creators, developers, and anyone looking to save big this season —
 | Product | Description | Discount | Link |
 |----------|--------------|-----------|------|
 | [Firsto](https://firsto.co) | Launch your SaaS or AI tool, get indexed on Google fast and reach real users. | 20% OFF on all Launch Plans with code `BLACKFRIDAY` | [Claim Deal](https://firsto.co)
+| [ShiftApp](https://shiftapp.com) | Simple, reliable staff scheduling software for small teams to manage shifts, availability, and notifications easily. | 70% OFF on all plas for 6 months with code `BLACKFRIDAY2025` | [Claim Deal](https://shiftapp.com/black-friday)
 
 
 ### 🎓 Courses & Learning
