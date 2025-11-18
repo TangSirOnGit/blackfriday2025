@@ -10,7 +10,9 @@ Perfect for creators, developers, and anyone looking to save big this season —
 ### 💻 Software & Tools
 | Product | Description | Discount | Link |
 |----------|--------------|-----------|------|
-| | | | |
+| 1  | [Exploit Pack](https://www.exploitpack.com/products/exploit-pack) | Exploit Framework. Create, modify, and deploy exploits on the fly. Get access to over 39,500+ exploits, zero-days from our lab, implants and utilities. | Lifetime license | Now – |
+| 2  | [Control Pack](https://www.exploitpack.com/products/control-pack) | C2 Framework. Gives you full access to the most advanced and stealthiest post-exploitation C2 framework. | Lifetime license | Now – |
+| 3 | [Kernel Pack](https://www.exploitpack.com/products/kernel-pack) | Kernel Framework. The game over tool that allows you to create your own rootkit (driver) and uses exploits to obtain ring-0 access.  | Lifetime license | Now – |
 
 ### 🤖 AI & Productivity
 | Product | Description | Discount | Link |
